@@ -1,63 +1,118 @@
-* {
-    font-family: "Roboto", sans-serif;
+@import "tailwindcss";
+
+*{
+        font-family: "Roboto", sans-serif;
 }
 
-html {
+body{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+
+.navBar{
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+
+.letTalkBtn{
+    font-size: 12px;
+}
+
+/* .navBar{
+    height: 9%;
+} */
+
+.introducContainer{
+    margin-top: 20px;
+    height: 91%;
+}
+
+.introduction{
+    width: 550px;
+}
+
+.Welcome{
+    font-size:20px;
+    letter-spacing: 1.5px;
+    color: gray;
+    
+}
+
+.name{
+    margin-top: -22px;
+    font-size: 80px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+.major{
+    margin-top: 50px;
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+.text{
+    color: gray;
+}
+
+.button{
+    margin-top: 60px;
+}
+
+.profileImg{
+    width: 450px;
+    right: 50px;
+}
+
+.image{
+box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+
+html{
     scroll-behavior: smooth;
 }
 
-body {
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden; /* safety net: no sideways scroll on phones */
-}
+/* About Me */
 
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
 
-/* One shared container = consistent left/right margins on every section */
-.container-x {
-    width: 100%;
-    max-width: 72rem;               /* 1152px */
-    margin-inline: auto;
-    padding-inline: 1.5rem;         /* mobile */
-}
-
-@media (min-width: 640px) {
-    .container-x { padding-inline: 2rem; }
-}
-
-@media (min-width: 1024px) {
-    .container-x { padding-inline: 3rem; }
-}
-
-/* Sticky navbar is 4rem tall, so anchor links stop just below it */
-section {
-    scroll-margin-top: 4rem;
-}
-
-.image {
-    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-}
-
-.project > img {
-    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
-                rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
-}
-
-.h1AboutMe {
+.h1AboutMe{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-.headertextskill {
+
+.introducAboutMe >p ,h1{
+    letter-spacing: 1px;
+}
+
+.headertextskill{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Respect users who prefer less motion */
-@media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    * { transition: none !important; }
+.frontendBox{
+    letter-spacing: 1px;
+}
+
+
+.project >img{
+box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;}
+
+
+.lastContainer {
+    scroll-margin-top: 75px;
+}
+
+
+#project{
+    scroll-margin-top: 75px;
+}
+
+#skills{
+    scroll-margin-top: 55px;
+}
+
+#home{
+    scroll-margin-top: 75px;
 }

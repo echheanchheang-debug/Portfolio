@@ -5,238 +5,248 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eechhean | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=home_max" />
     <link
-        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <!-- Tailwind v4 browser build (remove this and use your built output.css for production) -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./output.css">
 </head>
 
-<body class="text-gray-900 antialiased">
+<body>
 
     <!-- NAVBAR -->
-    <header class="sticky top-0 z-50 bg-white shadow-lg">
-        <nav class="container-x flex h-16 items-center justify-between">
-            <a href="#home" class="text-lg font-bold sm:text-xl">PORTFOLIO</a>
+    <nav
+        class="navBar sticky top-0 z-50 bg-white lg:w-full h-16 flex justify-between shadow-lg items-center px-6 lg:px-12">
+        <a href="#home" class="navLink text-xl font-bold">PORTFOLIO</a>
 
-            <ul class="hidden items-center gap-2 lg:flex xl:gap-6">
-                <li><a href="#home" class="rounded-lg px-3 py-1 transition duration-300 hover:bg-slate-100 active:scale-95">Home</a></li>
-                <li><a href="#about" class="rounded-lg px-3 py-1 transition duration-300 hover:bg-slate-100 active:scale-95">About</a></li>
-                <li><a href="#skills" class="rounded-lg px-3 py-1 transition duration-300 hover:bg-slate-100 active:scale-95">Skills</a></li>
-                <li><a href="#project" class="rounded-lg px-3 py-1 transition duration-300 hover:bg-slate-100 active:scale-95">Project</a></li>
-                <li><a href="#service" class="rounded-lg px-3 py-1 transition duration-300 hover:bg-slate-100 active:scale-95">Service</a></li>
-            </ul>
+        <ul class="menu flex gap-9">
+            <li><a href="#home"
+                    class="navLink lg:flex hidden hover:bg-slate-100 active:scale-95 transition duration-500 ease-in-out px-3 py-1 rounded-lg">Home</a>
+            </li>
+            <li><a href="#about"
+                    class="navLink lg:flex hidden hover:bg-slate-100 active:scale-95 transition duration-500 ease-in-out px-3 py-1 rounded-lg">About</a>
+            </li>
+            <li><a href="#skills"
+                    class="navLink lg:flex hidden hover:bg-slate-100 active:scale-95 transition duration-500 ease-in-out px-3 py-1 rounded-lg">Skills</a>
+            </li>
+            <li><a href="#project"
+                    class="navLink lg:flex hidden hover:bg-slate-100 active:scale-95 transition duration-500 ease-in-out px-3 py-1 rounded-lg">Project</a>
+            </li>
+            <li><a href="#service"
+                    class="navLink lg:flex hidden hover:bg-slate-100 active:scale-95 transition duration-500 ease-in-out px-3 py-1 rounded-lg">Service</a>
+            </li>
+        </ul>
 
-            <div class="flex items-center gap-3">
-                <a href="#contact"
-                    class="rounded-lg bg-black px-4 py-2 text-xs text-white shadow-lg transition duration-150 hover:bg-gray-700 active:scale-95 sm:text-sm">Let's Talk</a>
-                <button id="menuBtn" class="px-2 text-2xl lg:hidden" aria-label="Open menu"
-                    aria-expanded="false" aria-controls="mobileMenu">&#9776;</button>
+        <div class="flex items-center gap-3">
+            <a href="#contact"
+                class="letTalkBtn bg-black text-white px-4 rounded-lg shadow-lg py-2 hover:bg-gray-700 transition duration-150 ease-in-out active:scale-95">Let's
+                Talk</a>
+            <!-- Mobile menu button -->
+            <button id="menuBtn" class="lg:hidden text-2xl px-2" aria-label="Open menu"
+                aria-expanded="false">&#9776;</button>
+        </div>
+    </nav>
+
+    <!-- Mobile dropdown menu -->
+    <div id="mobileMenu" class="hidden lg:hidden sticky top-16 z-40 bg-white shadow-lg flex-col px-6 py-3">
+        <a href="#home" class="navLink block py-2">Home</a>
+        <a href="#about" class="navLink block py-2">About</a>
+        <a href="#skills" class="navLink block py-2">Skills</a>
+        <a href="#project" class="navLink block py-2">Project</a>
+        <a href="#service" class="navLink block py-2">Service</a>
+    </div>
+
+    <!-- HOME -->
+    <section id="home" class="WelcomeContainer lg:h-screen">
+        <div
+            class="introducContainer lg:flex lg:flex-row lg:items-center lg:justify-between lg:px-50 p-6 flex justify-center flex-col items-center gap-18">
+
+            <div class="introduction">
+                <h3 class="Welcome lg:mt-0 lg:flex lg:justify-start items-center flex justify-center">Hello, welcome to
+                    my portfolio</h3>
+                <div class="flex justify-center items-center lg:justify-start">
+                    <span class="name lg:flex lg:gap-6 flex flex-col justify-center">
+                        <p class="flex justify-center lg:flex lg:justify-start">Hi, I'm </p>
+                        <p class="text-blue-600 lg:-mt-16 -mt-10">EECHHEAN</p>
+                    </span>
+                </div>
+                <p class="major flex justify-center lg:flex lg:justify-start">Web Developer</p>
+                <div class="lg:justify-start lg:flex lg:items-start flex flex-col justify-center items-center">
+                    <span class="text">I turn ideas into thoughtful digital products -</span>
+                    <span class="text">with clean code, polished interfaces, and experiences people enjoy using.</span>
+                </div>
+                <div class="button lg:flex lg:gap-3 flex flex-col gap-3 mt-6">
+                    <a href="#project"
+                        class="flex justify-center transition-all duration-300 ease-in-out active:scale-95 hover:bg-gray-800 exploreWorkBtn bg-black text-white px-18 py-2 rounded-lg shadow-lg">
+                        Explore my work
+                    </a>
+                    <a href="#contact"
+                        class="flex justify-center hover:bg-gray-200 hover:outline-1 active:scale-95 hover:outline-black transition-all duration-300 ease-in-out letTalkBtn2 px-9 py-2 shadow-lg outline-1 outline-gray-400 rounded-lg">
+                        Let's talk
+                    </a>
+                </div>
             </div>
-        </nav>
 
-        <!-- Mobile dropdown -->
-        <div id="mobileMenu" class="hidden border-t border-gray-100 bg-white lg:hidden">
-            <div class="container-x flex flex-col py-2">
-                <a href="#home" class="py-3">Home</a>
-                <a href="#about" class="py-3">About</a>
-                <a href="#skills" class="py-3">Skills</a>
-                <a href="#project" class="py-3">Project</a>
-                <a href="#service" class="py-3">Service</a>
+            <span class="image rounded-2xl shadow-lg">
+                <img src="image/IMG_5650.JPG" class="profileImg image rounded-2xl shadow-lg"
+                    alt="Eechhean profile photo">
+            </span>
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="mainContainerAboutMe w-full">
+        <div
+            class="infoContainer lg:px-30 lg:flex-row items-center gap-20 lg:flex flex flex-col bg-black lg:min-h-screen w-full">
+            <div class="imageAboutMe lg:p-0 px-20 pt-20">
+                <img src="image/Myimage.png"
+                    class="lg:w-[450px] lg:m-0 lg:p-0 relative shadow-[0_0_20px_rgba(255,255,255,0.5)] overflow-hidden rounded-2xl"
+                    alt="Eechhean">
+            </div>
+            <div class="introducAboutMe lg:w-[65%] lg:p-5 relative text-white px-10 pb-10 lg:pr-0 pr-10">
+                <h1 class="h1AboutMe font-extrabold text-5xl">About Me</h1>
+                <p class="mt-4">Hi! I'm <b><i>Eechhean</i></b>, a second-year Computer Science student at the
+                    <b><i>Royal University of Phnom Penh (RUPP).</i></b></p>
+                <p class="mt-6">I'm passionate about technology and programming, especially web development. Alongside
+                    my university
+                    studies, I'm also studying <b><i>Front-End Web Development at ETEC Center</i></b>, where I'm
+                    improving my skills
+                    in HTML, CSS, JavaScript, and modern web technologies.</p>
+                <p class="mt-6">Currently, I work in the <b><i>Human Resources (HR) Department at Phnom Penh Autonomous
+                            Port (PPAP).</i></b> Through this experience, I continue to develop my communication,
+                    teamwork, organizational, and problem-solving skills.</p>
+                <p class="mt-6">I'm always eager to learn new things, explore new technologies, and challenge myself. My
+                    goal is to become a professional developer and use my knowledge to build useful, creative, and
+                    user-friendly applications.</p>
+
+                <hr class="mt-10 text-gray-500">
+                <hr class="mt-1 text-gray-500">
+
+                <div>
+                    <p class="text-blue-300 mt-5">- echheanchheang@gmail.com</p>
+                    <p class="text-blue-300">- (096) 291 0704</p>
+                </div>
             </div>
         </div>
-    </header>
+    </section>
 
-    <main>
-        <!-- HOME -->
-        <section id="home" class="flex items-center py-12 sm:py-16 lg:min-h-[calc(100vh-4rem)] lg:py-0">
-            <div class="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+    <!-- SKILLS -->
+    <section id="skills" class="skillTecnology bg-white py-8 px-6 lg:px-15 lg:min-h-screen">
+        <div class="headerskillTecnology">
+            <h1 class="headertextskill mb-2 text-5xl font-extrabold">Skills & Technologies</h1>
+            <p class="text-gray-600">The tools I use to shape ideas into fast, responsive, and reliable digital
+                experiences</p>
+        </div>
 
-                <div class="order-2 text-center lg:order-1 lg:text-left">
-                    <h3 class="text-base tracking-wider text-gray-500 sm:text-xl">Hello, welcome to my portfolio</h3>
+        <div class="py-20 gap-10 lg:justify-between items-center -mt-12 flex flex-col lg:flex-row">
 
-                    <h1 class="mt-3 font-bold leading-none tracking-wide">
-                        <span class="block text-4xl sm:text-6xl lg:text-7xl">Hi, I'm</span>
-                        <span class="mt-2 block text-5xl text-blue-600 sm:text-7xl lg:text-8xl">EECHHEAN</span>
-                    </h1>
+            <!-- Frontend -->
+            <div
+                class="shadow-lg hover:scale-y-105 transition-all duration-500 hover:text-white ease-in-out group hover:bg-black frontendBox w-full max-w-[400px] h-[500px] bg-gray-300 rounded-2xl flex flex-col items-center justify-center">
+                <img class="transition-all duration-300 ease-in-out frontEndimage group-hover:hidden w-30"
+                    src="image/frontendImage.png" alt="">
+                <img class="transition duration-300 ease-in-out frontEndimage hidden group-hover:block rounded-xl w-30"
+                    src="image/hoverFrontendImage.png" alt="">
+                <h1 class="text-2xl mt-5 mb-5 font-extrabold">FRONTEND</h1>
+                <p class="text-center font-bold">HTML, CSS, JavaScript, React JS,</p>
+                <p class="text-center font-bold">Next JS, Tailwind CSS</p>
+            </div>
 
-                    <p class="mt-6 text-2xl tracking-wide sm:mt-8 sm:text-3xl">Web Developer</p>
+            <!-- Backend -->
+            <div
+                class="shadow-lg hover:scale-y-105 transition-all duration-300 hover:text-white ease-in-out group hover:bg-black frontendBox w-full max-w-[400px] h-[500px] bg-gray-300 rounded-2xl flex flex-col items-center justify-center">
+                <img class="transition-all duration-300 ease-in-out frontEndimage group-hover:hidden w-30"
+                    src="image/BackendImage.png" alt="">
+                <img class="transition duration-100 ease-in-out frontEndimage hidden group-hover:block rounded-xl w-30"
+                    src="image/HoverBackendImage.png" alt="">
+                <h1 class="text-2xl mt-5 mb-5 font-extrabold">BACKEND</h1>
+                <p class="text-center font-bold">Node JS, PHP, REST API,</p>
+                <p class="text-center font-bold">MySQL, PostgreSQL</p>
+            </div>
 
-                    <p class="mx-auto mt-4 max-w-md text-gray-500 lg:mx-0">
-                        I turn ideas into thoughtful digital products with clean code, polished interfaces, and
-                        experiences people enjoy using.
-                    </p>
+            <!-- Tools -->
+            <div
+                class="shadow-lg hover:scale-y-105 transition-all duration-500 hover:text-white ease-in-out group hover:bg-black frontendBox w-full max-w-[400px] h-[500px] bg-gray-300 rounded-2xl flex flex-col items-center justify-center">
+                <img class="transition-all duration-300 ease-in-out frontEndimage group-hover:hidden w-30"
+                    src="image/DataBaseImage.png" alt="">
+                <img class="transition duration-300 ease-in-out frontEndimage hidden group-hover:block rounded-xl w-34"
+                    src="image/HoverDataBase.png" alt="">
+                <h1 class="text-2xl mt-5 mb-5 font-extrabold">TOOLS</h1>
+                <p class="text-center font-bold">Git, GitHub, VS Code,</p>
+                <p class="text-center font-bold">Figma, Google Apps Script</p>
+            </div>
+        </div>
+    </section>
 
-                    <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
-                        <a href="#project"
-                            class="rounded-lg bg-black px-8 py-3 text-center text-white shadow-lg transition-all duration-300 hover:bg-gray-800 active:scale-95">Explore my work</a>
-                        <a href="#contact"
-                            class="rounded-lg px-8 py-3 text-center shadow-lg outline-1 outline-gray-400 transition-all duration-300 hover:bg-gray-200 hover:outline-black active:scale-95">Let's talk</a>
-                    </div>
+    <!-- PROJECT -->
+    <section id="project" class="projectContainer py-8 px-6 lg:px-15 lg:min-h-[100vh]">
+        <div class="headerprojectTecnology bg-white">
+            <h1 class="headertextproject mb-2 text-5xl font-extrabold">Projects</h1>
+            <p class="text-gray-600">A selection of things I've designed and built</p>
+        </div>
+
+        <div class="project mt-15 w-full lg:flex lg:flex-row flex flex-col lg:gap-0 gap-5 justify-between">
+            <img class="lg:w-[47.5%] rounded-2xl" src="image/projectImage1.png" alt="Project 1 preview">
+            <img class="lg:w-[47.5%] rounded-2xl" src="image/projectImage2.png" alt="Project 2 preview">
+        </div>
+    </section>
+
+    <!-- SERVICE + CONTACT + FOOTER -->
+    <div class="lastContainer h-[92vh]">
+        <section id="service" class="serviceInfo lg:h-[48%] flex flex-col lg:flex-row">
+            <div class="howIcanHelp lg:w-[50%] w-full p-10 flex justify-center items-center">
+                <div>
+                    <h2 class="text-5xl font-extrabold">How I can help</h2>
+                    <p class="mt-3 text-gray-700">From a first idea to a finished product.</p>
                 </div>
-
-                <div class="order-1 flex justify-center lg:order-2 lg:justify-end">
-                    <img src="image/IMG_5650.JPG" alt="Eechhean profile photo"
-                        class="image w-full max-w-[260px] rounded-2xl object-cover sm:max-w-sm lg:max-w-[450px]">
-                </div>
+            </div>
+            <div class="infoHowCanHelp lg:w-[50%] w-full p-10  text-white flex justify-center items-center ">
+                <ul class="space-y-6 mt-10">
+                    <li>
+                        <h3 class="text-lg text-black font-semibold">Responsive websites and landing pages</h3>
+                        <p class="text-gray-600">Mobile-first websites that look great on any screen and turn visitors
+                            into customers.</p>
+                    </li>
+                    <li>
+                        <h3 class="text-lg text-black font-semibold">Portfolio and business sites</h3>
+                        <p class="text-gray-600">Professional sites that showcase your work and brand, with clear
+                            structure and fast loading.</p>
+                    </li>
+                    <li>
+                        <h3 class="text-lg text-black font-semibold">Front-end development with React and Tailwind CSS</h3>
+                        <p class="text-gray-600">Reusable, modern UI components with consistent and maintainable
+                            styling.</p>
+                    </li>
+                    <li>
+                        <h3 class="text-lg text-black font-semibold">Automation with Google Apps Script</h3>
+                        <p class="text-gray-600">Custom scripts that automate tasks in Google Workspace and save hours
+                            of manual work.</p>
+                    </li>
+                </ul>
             </div>
         </section>
 
-        <!-- ABOUT ME -->
-        <section id="about" class="bg-black py-14 text-white sm:py-20 lg:py-24">
-            <div class="container-x grid items-center gap-10 lg:grid-cols-5 lg:gap-16">
-                <div class="mx-auto w-full max-w-xs sm:max-w-sm lg:col-span-2 lg:max-w-none">
-                    <img src="image/Myimage.png" alt="Eechhean"
-                        class="w-full rounded-2xl shadow-[0_0_20px_rgba(255,255,255,0.5)]">
-                </div>
-
-                <div class="lg:col-span-3">
-                    <h2 class="h1AboutMe text-4xl font-extrabold sm:text-5xl">About Me</h2>
-
-                    <div class="mt-6 space-y-5 leading-relaxed tracking-wide">
-                        <p>Hi! I'm <b><i>Eechhean</i></b>, a second-year Computer Science student at the
-                            <b><i>Royal University of Phnom Penh (RUPP).</i></b></p>
-                        <p>I'm passionate about technology and programming, especially web development. Alongside my
-                            university studies, I'm also studying <b><i>Front-End Web Development at ETEC Center</i></b>,
-                            where I'm improving my skills in HTML, CSS, JavaScript, and modern web technologies.</p>
-                        <p>Currently, I work in the <b><i>Human Resources (HR) Department at Phnom Penh Autonomous Port
-                                    (PPAP).</i></b> Through this experience, I continue to develop my communication,
-                            teamwork, organizational, and problem-solving skills.</p>
-                        <p>I'm always eager to learn new things, explore new technologies, and challenge myself. My goal
-                            is to become a professional developer and use my knowledge to build useful, creative, and
-                            user-friendly applications.</p>
-                    </div>
-
-                    <hr class="mt-10 border-gray-600">
-                    <div class="mt-5 space-y-1 break-words text-blue-300">
-                        <p>- echheanchheang@gmail.com</p>
-                        <p>- (096) 291 0704</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section id="skills" class="bg-white py-14 sm:py-20 lg:py-24">
-            <div class="container-x">
-                <h2 class="headertextskill text-4xl font-extrabold sm:text-5xl">Skills &amp; Technologies</h2>
-                <p class="mt-3 max-w-2xl text-gray-600">The tools I use to shape ideas into fast, responsive, and
-                    reliable digital experiences</p>
-
-                <div class="mt-10 grid gap-6 sm:mt-14 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-
-                    <!-- Frontend -->
-                    <div class="group flex min-h-[320px] flex-col items-center justify-center rounded-2xl bg-gray-300 p-8 text-center shadow-lg transition-all duration-500 hover:bg-black hover:text-white sm:min-h-[380px]">
-                        <img class="w-24 group-hover:hidden sm:w-28" src="image/frontendImage.png" alt="">
-                        <img class="hidden w-24 rounded-xl group-hover:block sm:w-28" src="image/hoverFrontendImage.png" alt="">
-                        <h3 class="mb-4 mt-5 text-2xl font-extrabold tracking-wide">FRONTEND</h3>
-                        <p class="font-bold">HTML, CSS, JavaScript, React JS,<br>Next JS, Tailwind CSS</p>
-                    </div>
-
-                    <!-- Backend -->
-                    <div class="group flex min-h-[320px] flex-col items-center justify-center rounded-2xl bg-gray-300 p-8 text-center shadow-lg transition-all duration-500 hover:bg-black hover:text-white sm:min-h-[380px]">
-                        <img class="w-24 group-hover:hidden sm:w-28" src="image/BackendImage.png" alt="">
-                        <img class="hidden w-24 rounded-xl group-hover:block sm:w-28" src="image/HoverBackendImage.png" alt="">
-                        <h3 class="mb-4 mt-5 text-2xl font-extrabold tracking-wide">BACKEND</h3>
-                        <p class="font-bold">Node JS, PHP, REST API,<br>MySQL, PostgreSQL</p>
-                    </div>
-
-                    <!-- Tools -->
-                    <div class="group flex min-h-[320px] flex-col items-center justify-center rounded-2xl bg-gray-300 p-8 text-center shadow-lg transition-all duration-500 hover:bg-black hover:text-white sm:min-h-[380px] md:col-span-2 lg:col-span-1">
-                        <img class="w-24 group-hover:hidden sm:w-28" src="image/DataBaseImage.png" alt="">
-                        <img class="hidden w-24 rounded-xl group-hover:block sm:w-28" src="image/HoverDataBase.png" alt="">
-                        <h3 class="mb-4 mt-5 text-2xl font-extrabold tracking-wide">TOOLS</h3>
-                        <p class="font-bold">Git, GitHub, VS Code,<br>Figma, Google Apps Script</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECT -->
-        <section id="project" class="py-14 sm:py-20 lg:py-24">
-            <div class="container-x">
-                <h2 class="headertextproject text-4xl font-extrabold sm:text-5xl">Projects</h2>
-                <p class="mt-3 text-gray-600">A selection of things I've designed and built</p>
-
-                <div class="project mt-10 grid gap-6 sm:mt-14 md:grid-cols-2 lg:gap-8">
-                    <img class="w-full rounded-2xl" src="image/projectImage1.png" alt="Project 1 preview">
-                    <img class="w-full rounded-2xl" src="image/projectImage2.png" alt="Project 2 preview">
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICE -->
-        <section id="service" class="serviceInfo">
-            <div class="grid lg:grid-cols-2">
-                <div class="howIcanHelp flex items-center justify-center px-6 py-12 sm:px-10 lg:py-20">
-                    <div class="w-full max-w-md">
-                        <h2 class="text-4xl font-extrabold sm:text-5xl">How I can help</h2>
-                        <p class="mt-3 text-gray-700">From a first idea to a finished product.</p>
-                    </div>
-                </div>
-
-                <div class="infoHowCanHelp flex items-center justify-center px-6 py-12 sm:px-10 lg:py-20">
-                    <ul class="w-full max-w-md space-y-6">
-                        <li>
-                            <h3 class="text-lg font-semibold text-black">Responsive websites and landing pages</h3>
-                            <p class="text-gray-600">Mobile-first websites that look great on any screen and turn
-                                visitors into customers.</p>
-                        </li>
-                        <li>
-                            <h3 class="text-lg font-semibold text-black">Portfolio and business sites</h3>
-                            <p class="text-gray-600">Professional sites that showcase your work and brand, with clear
-                                structure and fast loading.</p>
-                        </li>
-                        <li>
-                            <h3 class="text-lg font-semibold text-black">Front-end development with React and Tailwind CSS</h3>
-                            <p class="text-gray-600">Reusable, modern UI components with consistent and maintainable
-                                styling.</p>
-                        </li>
-                        <li>
-                            <h3 class="text-lg font-semibold text-black">Automation with Google Apps Script</h3>
-                            <p class="text-gray-600">Custom scripts that automate tasks in Google Workspace and save
-                                hours of manual work.</p>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="px-6 py-16 text-center sm:py-20 lg:py-24">
-            <h2 class="text-4xl font-extrabold sm:text-5xl lg:text-6xl">Let's work together</h2>
-            <p class="mt-4 break-words">echheanchheang@gmail.com <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
-                <br class="sm:hidden">(096) 291 0704</p>
+        <section id="contact"
+            class="PortfolioContianer lg:h-[42%] p-10 flex flex-col items-center justify-center text-center">
+            <h2 class="text-6xl font-extrabold">Let's work together</h2>
+            <p class="mt-3">echheanchheang@gmail.com &nbsp;|&nbsp; (096) 291 0704</p>
             <a href="mailto:echheanchheang@gmail.com"
-                class="mt-8 inline-block w-full max-w-xs rounded-lg bg-black py-3 text-white shadow-lg transition hover:bg-gray-800 active:scale-95">Send an email</a>
+                class="mt-6 bg-black  w-100 py-2 rounded-lg shadow-lg hover:bg-gray-800 active:scale-95 transition text-white"><button>Send
+                    an email</button></a>
         </section>
-    </main>
 
-    <!-- FOOTER -->
-    <footer class="bg-black py-6 text-white">
-        <div class="container-x flex items-center justify-between gap-4 text-sm sm:text-base">
+        <footer class="serviceFooter bg-black text-white lg:h-[10%] p-6 flex items-center justify-between">
             <p>&copy; 2026 Eechhean</p>
-            <a href="#home" class="hover:underline">Back to top</a>
-        </div>
-    </footer>
+            <a href="#home" class="navLink hover:underline">Back to top</a>
+        </footer>
+    </div>
 
-    <script>
-        const menuBtn = document.getElementById('menuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-
-        function setMenu(open) {
-            mobileMenu.classList.toggle('hidden', !open);
-            menuBtn.setAttribute('aria-expanded', String(open));
-            menuBtn.innerHTML = open ? '&#10005;' : '&#9776;';
-        }
-
-        menuBtn.addEventListener('click', () => setMenu(mobileMenu.classList.contains('hidden')));
-        mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-        window.addEventListener('resize', () => { if (window.innerWidth >= 1024) setMenu(false); });
-    </script>
+    <!-- <script src="javaScript.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </body>
 
 </html>
