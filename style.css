@@ -12,9 +12,6 @@ body {
     overflow-x: hidden; /* safety net: no sideways scroll on phones */
 }
 
-
-
-
 img {
     max-width: 100%;
     height: auto;
@@ -35,6 +32,24 @@ img {
 
 @media (min-width: 1024px) {
     .container-x { padding-inline: 3rem; }
+}
+
+/* In-app browsers (Telegram, Instagram...) draw their own bar over the page.
+   This strip fills that area with the navbar color so no page content shows through. */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: env(safe-area-inset-top, 0px);
+    background: #ffffff;
+    z-index: 40; /* above page content, below the navbar (z-50) */
+}
+
+/* Keep the footer text above the browser's bottom toolbar */
+.footer-safe {
+    padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
 }
 
 /* Sticky navbar is 4rem tall, so anchor links stop just below it */
